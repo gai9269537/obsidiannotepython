@@ -13,6 +13,9 @@
       command = "./devserver.sh";
       port = 5000;
     }];
+    env = {
+      NAME = "World Kha";
+    };
     workspace = {
       # Runs when a workspace is first created with this `dev.nix` file
       onCreate = {
