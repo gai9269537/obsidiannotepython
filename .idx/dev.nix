@@ -8,6 +8,11 @@
   idx = {
     # Search for the extensions you want on https://open-vsx.org/ and use "publisher.id"
     extensions = [ "ms-python.python" "rangav.vscode-thunder-client" ];
+    previews = [{
+      label = "web";
+      command = "./devserver.sh";
+      port = 5000;
+    }];
     workspace = {
       # Runs when a workspace is first created with this `dev.nix` file
       onCreate = {
@@ -17,7 +22,7 @@
         default.openFiles = [ "README.md" "src/index.html" "main.py" ];
       };
       # Runs when a workspace is (re)started
-      onStart = { run-server = "./devserver.sh"; };
+      onStart = {};
     };
   };
 }
